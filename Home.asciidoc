@@ -1,0 +1,47 @@
+# 1. Project title: FitAppka (working name)
+
+***
+
+## 2. Project members:
+    * Jonasz Baliński
+    * Michał Kolczok
+    * Adam Kucharski
+	
+***
+
+## 3. Application type: mobile (for Android system)
+	
+***
+
+## 4. Programming languages and technologies used:
+    * Kotlin language
+    * Android Studio
+    * Google Firebase
+	
+***
+
+## 5. App features:
+    * Weight tracking
+        - Allows user to store weight data
+        - Draws a graph of weight changes to visualise progression
+
+    * Training stopwatch
+        - Helps user in intervals and exercises like planks
+
+    * Progress tracking
+        - Allows user to store weight data
+        - Draws a graph of weight changes to visualise progression
+
+    * Exercise database
+        - Contains exercise info includes used muscule part
+        - Can be searched by name or by used muscule part
+        - Allows adding a new exercises (visible only in user account)
+
+    * Trainings history
+        - Allows user to store all informations from training 
+        - Helps in compare results of different trainings
+        - Draws a graph of progression in choosen exercise
+
+    * Database of example training plans
+        - Stores a few basic training plans reccomended by profesional trainers
+        - Contains info about difficulty level and main goal (muscule gaining, fat burning etc.)
